@@ -563,3 +563,115 @@ footer {
         animation: none;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* DIscover Area styling */
+
+.discover-intro {
+    margin-bottom: 1.25rem;
+}
+
+.discover-intro h1 {
+    color: var(--primary);
+    font-size: 1.75rem;
+    margin-bottom: 0.4rem;
+}
+
+.visit-banner {
+    margin-top: 0.85rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--card);
+    border-left: 4px solid var(--primary);
+    border-radius: 6px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.discover-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+}
+
+.card-1 { grid-area: card1; }
+.card-2 { grid-area: card2; }
+.card-3 { grid-area: card3; }
+.card-4 { grid-area: card4; }
+.card-5 { grid-area: card5; }
+.card-6 { grid-area: card6; }
+.card-7 { grid-area: card7; }
+.card-8 { grid-area: card8; }
+
+.discover-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.discover-card h2 {
+    color: var(--primary);
+    font-size: 1.15rem;
+}
+
+.discover-card figure {
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.discover-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+}
+
+.discover-card address {
+    font-style: normal;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+.learn-more-btn {
+    margin-top: auto;
+    align-self: flex-start;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 0.55rem 1rem;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.modal-address {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}

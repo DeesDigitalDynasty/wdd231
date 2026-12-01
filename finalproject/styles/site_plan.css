@@ -1,0 +1,195 @@
+:root {
+    --electric-blue: #007BFF;
+    --charcoal: #343A40;
+    --eco-green: #28A745;
+    --off-white: #F8F9FA;
+    --alert-red: #DC3545;
+    --border-gray: #dee2e6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--off-white);
+    color: var(--charcoal);
+    line-height: 1.6;
+    padding: 0 1rem;
+}
+
+/* Header */
+header {
+    background-color: var(--charcoal);
+    color: white;
+    padding: 2rem 1rem;
+    margin: 0 -1rem 2rem -1rem;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+h1 {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #ccc;
+    font-size: 1rem;
+}
+
+h2 {
+    color: var(--charcoal);
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--electric-blue);
+}
+
+h3 {
+    color: var(--electric-blue);
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Main layout */
+main {
+    max-width: 900px;
+    margin: 0 auto 3rem auto;
+}
+
+section {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-gray);
+}
+
+section p, section ul, section table {
+    margin-bottom: 0.75rem;
+}
+
+section p:last-child {
+    margin-bottom: 0;
+}
+
+section ul {
+    padding-left: 1.5rem;
+}
+
+section li {
+    margin-bottom: 0.5rem;
+}
+
+/* Color table */
+.color-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+}
+
+.color-table th,
+.color-table td {
+    border: 1px solid var(--border-gray);
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    vertical-align: middle;
+}
+
+
+
+.swatch {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 3px;
+    margin-right: 0.5rem;
+    vertical-align: middle;
+    border: 1px solid var(--border-gray);
+}
+
+.swatch.electric { background-color: var(--electric-blue); }
+.swatch.dark     { background-color: var(--charcoal); }
+.swatch.green    { background-color: var(--eco-green); }
+.swatch.light    { background-color: var(--off-white); }
+.swatch.danger   { background-color: var(--alert-red); }
+
+code {
+    font-family: 'Courier New', monospace;
+    background: #f1f1f1;
+    padding: 0.1rem 0.35rem;
+    border-radius: 3px;
+    font-size: 0.9rem;
+}
+
+/* Typography samples */
+.font-card {
+    background: var(--off-white);
+    border: 1px solid var(--border-gray);
+    border-radius: 6px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.font-sample-montserrat {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--charcoal);
+    margin: 0.5rem 0 0.75rem 0;
+}
+
+.font-sample-roboto {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: var(--charcoal);
+    margin: 0.5rem 0 0.75rem 0;
+}
+
+/* Wireframe */
+.wireframe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.wireframe {
+    background: #fafafa;
+    border: 1px solid var(--border-gray);
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+.wireframe figcaption {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--electric-blue);
+    text-align: center;
+    margin-bottom: 0.75rem;
+}
+
+
+@media (min-width: 768px) {
+    h1 { font-size: 2.2rem; }
+
+    .wireframe-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    section {
+        padding: 2rem;
+    }
+}
