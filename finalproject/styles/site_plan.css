@@ -134,9 +134,9 @@ code {
 
 /* Typography samples */
 .font-card {
-    background: var(--off-white);
+    /* background: var(--off-white); */
     border: 1px solid var(--border-gray);
-    border-radius: 6px;
+    /* border-radius: 6px; */
     padding: 1rem;
     margin-bottom: 1rem;
 }
