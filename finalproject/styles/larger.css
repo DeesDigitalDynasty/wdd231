@@ -1,0 +1,50 @@
+@media (min-width: 768px) {
+
+  #menu-btn {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0;
+  }
+
+  nav li a {
+    border-top: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .feature-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .scooter-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+
+  .scooter-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+
+  .hero-text {
+    width: 60%;
+  }
+}

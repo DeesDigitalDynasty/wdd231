@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Test Ride | VoltRide Ibadan</title>
+  <meta name="description" content="Book a free test ride on any electric scooter in Ibadan. Fill the form and we will contact you within 24 hours.">
+  <meta name="author" content="Oludayo Oluboyede">
+
+  <meta property="og:title" content="Book a Test Ride | VoltRide Ibadan">
+  <meta property="og:description" content="Try any scooter before you buy. Book a free test ride today.">
+  <meta property="og:image" content="images/hero.webp">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/main.js" type="module" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="images/logo.webp" alt="VoltRide logo" width="50" height="50">
+      <span class="site-name">VoltRide</span>
+    </div>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="scooters.html" aria-current="page">Scooters</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Book a Test Ride</h1>
+    <p>Fill this form and we will call you within 24 hours to set up your test ride.</p>
+
+    <form action="form-action.html" method="GET" class="booking-form">
+      <label for="fullname">Your Name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="scooter-choice">Which Scooter:</label>
+     <select id="scooter-choice" name="scooter">
+  <option value="Urban X">Urban X</option>
+  <option value="Pro Max">Pro Max</option>
+  <option value="EcoGlide 200">EcoGlide 200</option>
+  <option value="Swift S1">Swift S1</option>
+  <option value="City C3">City C3</option>
+  <option value="Swift Mini">Swift Mini</option>
+  <option value="Not sure yet">Not sure yet</option>
+</select>
+
+      <label for="ride-date">Preferred Date:</label>
+      <input type="date" id="ride-date" name="ride_date" required>
+
+      <label for="notes">Extra Notes:</label>
+      <textarea id="notes" name="notes" rows="4"></textarea>
+
+      <button type="submit" class="btn">Submit Booking</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> VoltRide Ibadan. All rights reserved.</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="YOUR_VIDEO_LINK_HERE" target="_blank">Project Video</a></p>
+  </footer>
+</body>
+</html>

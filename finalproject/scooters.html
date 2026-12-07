@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Scooters | VoltRide Ibadan</title>
+  <meta name="description" content="Browse our full catalog of electric scooters in Ibadan. Filter by brand and price, see specs, and save your favorites.">
+  <meta name="author" content="Oludayo Oluboyede">
+
+  <meta property="og:title" content="Browse Scooters | VoltRide Ibadan">
+  <meta property="og:description" content="Find your perfect electric scooter in Ibadan.">
+  <meta property="og:image" content="images/scooter1.webp">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/main.js" type="module" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="images/logo.webp" alt="VoltRide logo" width="50" height="50">
+      <span class="site-name">VoltRide</span>
+    </div>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="scooters.html" class="active" aria-current="page">Scooters</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>All Scooters</h1>
+
+    <div class="filter-box">
+      <label for="brand-select">Brand:</label>
+      <select id="brand-select">
+        <option value="all">All</option>
+        <option value="VoltRide">VoltRide</option>
+        <option value="EcoGlide">EcoGlide</option>
+        <option value="SwiftWheel">SwiftWheel</option>
+        <option value="CityRider">CityRider</option>
+      </select>
+
+      <label for="price-input">Max Price:</label>
+      <input type="number" id="price-input" placeholder="e.g. 500000">
+
+      <button id="filter-btn" class="btn">Filter</button>
+    </div>
+
+    <div id="scooter-grid" class="scooter-grid"></div>
+
+    <dialog id="details-modal">
+      <div id="modal-body"></div>
+      <button id="close-modal" class="btn">Close</button>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> VoltRide Ibadan. All rights reserved.</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="YOUR_VIDEO_LINK_HERE" target="_blank">Project Video</a></p>
+  </footer>
+</body>
+</html>

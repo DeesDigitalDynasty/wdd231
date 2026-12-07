@@ -1,0 +1,169 @@
+{
+  "scooters": [
+    {
+      "id": 1,
+      "name": "Urban X",
+      "brand": "VoltRide",
+      "price": 450000,
+      "range_km": 45,
+      "top_speed_kmh": 25,
+      "description": "Good daily scooter for getting around Ibadan.",
+      "in_stock": true,
+      "image": "images/scooter1.webp"
+    },
+    {
+      "id": 2,
+      "name": "Pro Max",
+      "brand": "VoltRide",
+      "price": 620000,
+      "range_km": 65,
+      "top_speed_kmh": 30,
+      "description": "Long range model for people who ride a lot.",
+      "in_stock": true,
+      "image": "images/scooter2.webp"
+    },
+    {
+      "id": 3,
+      "name": "EcoGlide 200",
+      "brand": "EcoGlide",
+      "price": 380000,
+      "range_km": 35,
+      "top_speed_kmh": 20,
+      "description": "Light and cheap, good for students.",
+      "in_stock": true,
+      "image": "images/scooter3.webp"
+    },
+    {
+      "id": 4,
+      "name": "EcoGlide Lite",
+      "brand": "EcoGlide",
+      "price": 290000,
+      "range_km": 25,
+      "top_speed_kmh": 18,
+      "description": "Budget option for short trips around campus.",
+      "in_stock": false,
+      "image": "images/scooter4.webp"
+    },
+    {
+      "id": 5,
+      "name": "Swift S1",
+      "brand": "SwiftWheel",
+      "price": 510000,
+      "range_km": 50,
+      "top_speed_kmh": 28,
+      "description": "Smooth ride and nice design.",
+      "in_stock": true,
+      "image": "images/scooter5.webp"
+    },
+    {
+      "id": 6,
+      "name": "Swift S2",
+      "brand": "SwiftWheel",
+      "price": 580000,
+      "range_km": 55,
+      "top_speed_kmh": 30,
+      "description": "Better battery than the S1 and faster too.",
+      "in_stock": true,
+      "image": "images/scooter6.webp"
+    },
+    {
+      "id": 7,
+      "name": "City C3",
+      "brand": "CityRider",
+      "price": 410000,
+      "range_km": 40,
+      "top_speed_kmh": 22,
+      "description": "Comfortable seat and reliable motor.",
+      "in_stock": true,
+      "image": "images/scooter7.webp"
+    },
+    {
+      "id": 8,
+      "name": "City C4 Pro",
+      "brand": "CityRider",
+      "price": 490000,
+      "range_km": 48,
+      "top_speed_kmh": 25,
+      "description": "Has better suspension for rough roads.",
+      "in_stock": true,
+      "image": "images/scooter8.webp"
+    },
+    {
+      "id": 9,
+      "name": "OffRoad",
+      "brand": "VoltRide",
+      "price": 750000,
+      "range_km": 70,
+      "top_speed_kmh": 35,
+      "description": "Big tires for bad roads and rough areas.",
+      "in_stock": false,
+      "image": "images/scooter9.webp"
+    },
+    {
+      "id": 10,
+      "name": "EcoGlide Max",
+      "brand": "EcoGlide",
+      "price": 530000,
+      "range_km": 60,
+      "top_speed_kmh": 27,
+      "description": "Best range in the EcoGlide lineup.",
+      "in_stock": true,
+      "image": "images/scooter10.webp"
+    },
+    {
+      "id": 11,
+      "name": "Swift Mini",
+      "brand": "SwiftWheel",
+      "price": 320000,
+      "range_km": 30,
+      "top_speed_kmh": 20,
+      "description": "Folds up small, easy to carry.",
+      "in_stock": true,
+      "image": "images/scooter11.webp"
+    },
+    {
+      "id": 12,
+      "name": "City Elite",
+      "brand": "CityRider",
+      "price": 680000,
+      "range_km": 65,
+      "top_speed_kmh": 32,
+      "description": "Premium model with smart display.",
+      "in_stock": true,
+      "image": "images/scooter12.webp"
+    },
+    {
+      "id": 13,
+      "name": "Commuter",
+      "brand": "VoltRide",
+      "price": 420000,
+      "range_km": 42,
+      "top_speed_kmh": 25,
+      "description": "Made for people going to work every day.",
+      "in_stock": true,
+      "image": "images/scooter13.webp"
+    },
+    {
+      "id": 14,
+      "name": "EcoGlide Fold",
+      "brand": "EcoGlide",
+      "price": 350000,
+      "range_km": 32,
+      "top_speed_kmh": 20,
+      "description": "Folds in like two seconds, great for buses.",
+      "in_stock": true,
+      "image": "images/scooter14.webp"
+    },
+    {
+      "id": 15,
+      "name": "Titan",
+      "brand": "VoltRide",
+      "price": 820000,
+      "range_km": 80,
+      "top_speed_kmh": 38,
+      "description": "The biggest range we sell, for serious riders.",
+      "in_stock": true,
+      "image": "images/scooter15.webp"
+    }
+  ]
+}
