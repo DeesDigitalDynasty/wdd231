@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Received | VoltRide Ibadan</title>
+  <meta name="description" content="Your test ride booking has been received by VoltRide Ibadan.">
+  <meta name="author" content="Oludayo Oluboyede">
+
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="images/logo.webp" alt="VoltRide logo" width="50" height="50">
+      <span class="site-name">VoltRide</span>
+    </div>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="scooters.html">Scooters</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Booking Received!</h1>
+    <p>Thanks! Here is the information you submitted:</p>
+    <div id="form-result" class="form-result"></div>
+    <a href="index.html" class="btn">Back to Home</a>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> VoltRide Ibadan. All rights reserved.</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="YOUR_VIDEO_LINK_HERE" target="_blank">Project Video</a></p>
+  </footer>
+
+  <script>
+    // hamburger menu
+    document.getElementById('menu-btn').addEventListener('click', function() {
+      document.getElementById('main-nav').classList.toggle('open');
+    });
+
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // show form data from url
+    const params = new URLSearchParams(window.location.search);
+    const resultBox = document.getElementById('form-result');
+
+    if (params.toString()) {
+      const labels = {
+        fullname: 'Name',
+        email: 'Email',
+        phone: 'Phone',
+        scooter: 'Scooter',
+        ride_date: 'Date',
+        notes: 'Notes'
+      };
+
+      const keys = ['fullname', 'email', 'phone', 'scooter', 'ride_date', 'notes'];
+      keys.forEach(function(key) {
+        if (params.has(key)) {
+          const value = params.get(key);
+          if (value) {
+            const p = document.createElement('p');
+            p.innerHTML = '<strong>' + labels[key] + ':</strong> ' + value;
+            resultBox.appendChild(p);
+          }
+        }
+      });
+    } else {
+      resultBox.innerHTML = '<p>No form data was received.</p>';
+    }
+  </script>
+</body>
+</html>

@@ -1,4 +1,3 @@
-// OpenWeatherMap API Configuration for Ibadan, Nigeria
 const apiKey = "dc405992dbfccfd57fbe1db4e62b06ef";
 const lat = 7.3775;
 const lon = 3.9470;

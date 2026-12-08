@@ -1,0 +1,469 @@
+
+:root {
+  --blue: #0056b3;
+  --green: #0d5c25;
+  --red: #a51c2b;
+  --dark: #343A40;
+  --light: #F8F9FA;
+  --gray-border: #dee2e6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* header */
+
+header {
+  background: var(--dark);
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-area img {
+  border-radius: 50%;
+}
+
+.site-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+#menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+nav.open {
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+nav li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: white;
+  text-decoration: none;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+nav li a:hover {
+  background: var(--blue);
+}
+
+nav li a.active {
+  background: var(--blue);
+  font-weight: bold;
+}
+
+/* main */
+
+main {
+  padding: 1.5rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--dark);
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: var(--dark);
+}
+
+/* buttons */
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.btn:hover {
+  background: var(--blue-dark);
+}
+
+/* hero */
+
+.hero {
+  position: relative;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 2 / 1;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  width: 88%;
+  text-align: center;
+}
+
+.hero-text h1 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+  margin-bottom: 0.75rem;
+}
+
+/* weather */
+
+.weather-area {
+  margin-bottom: 2rem;
+}
+
+.weather-card {
+  background: white;
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 1.25rem;
+  text-align: center;
+  min-height: 160px;
+  display: flex;  
+  flex-direction: column;   
+  justify-content: center;
+}
+
+.weather-card h3 {
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+.weather-temp {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: var(--blue);
+}
+
+.weather-small {
+  font-size: 0.9rem;
+  color: #495057; 
+}
+
+/* features */
+
+.why-us {
+  margin-bottom: 2rem;
+}
+
+.feature-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.feature {
+  background: white;
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.feature h3 {
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+/* filter box */
+
+.filter-box {
+  background: white;
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.filter-box label {
+  font-weight: 500;
+}
+
+.filter-box select,
+.filter-box input {
+  padding: 0.5rem;
+  border: 1px solid var(--gray-border);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* scooter grid */
+
+.scooter-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  min-height: 600px;
+}
+
+.scooter-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--gray-border);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.scooter-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  padding: 1rem;
+}
+
+.card-info h3 {
+  margin-bottom: 0.25rem;
+}
+
+.brand-name {
+  color: #495057; 
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--blue);
+  margin-bottom: 0.25rem;
+}
+
+.specs {
+  font-size: 0.9rem;
+  color: #495057; 
+  margin-bottom: 0.5rem;
+}
+
+.stock {
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+}
+
+.stock.in {
+  color: var(--green);
+}
+
+.stock.out {
+  color: var(--red);
+}
+
+.btn-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-row button {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+}
+
+.details-btn {
+  background: var(--blue);
+  color: white;
+}
+
+.details-btn:hover {
+  background: var(--blue-dark);
+}
+
+.fav-btn {
+  background: #eee;
+  color: #333;
+}
+
+.fav-btn.faved {
+  background: #ffc107;
+  color: #333;
+}
+
+.empty-msg {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid var(--gray-border);
+}
+
+/* modal */
+
+dialog {
+  border: none;
+  border-radius: 8px;
+  padding: 0;
+  max-width: 90%;
+  width: 500px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+#modal-body {
+  padding: 1.5rem;
+}
+
+#modal-body h2 {
+  margin-bottom: 1rem;
+}
+
+#modal-body img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+#modal-body p {
+  margin-bottom: 0.5rem;
+}
+
+#close-modal {
+  margin: 0 1.5rem 1.5rem;
+}
+
+/* form */
+
+.booking-form {
+  background: white;
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 600px;
+}
+
+.booking-form label {
+  font-weight: 500;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 0.6rem;
+  border: 1px solid var(--gray-border);
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.booking-form button {
+  align-self: flex-start;
+}
+
+/* form result */
+
+.form-result {
+  background: white;
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-result p {
+  margin-bottom: 0.5rem;
+}
+
+/* footer */
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #ffffff; 
+  text-decoration: underline; 
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+}
