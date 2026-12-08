@@ -1,6 +1,5 @@
 import { discoverItems } from "../data/discover.mjs";
 
-// track last visit in localstorage
 const visitBanner = document.querySelector("#visit-banner");
 const visitKey = "ibadanDiscoverLastVisit";
 const dayInMs = 1000 * 60 * 60 * 24;
@@ -25,7 +24,7 @@ if (visitBanner) {
   localStorage.setItem(visitKey, String(now));
 }
 
-// build cards from discoverItems
+
 const grid = document.querySelector("#discover-grid");
 const dialog = document.querySelector("#discover-modal");
 const dialogTitle = document.querySelector("#modal-title");
