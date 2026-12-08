@@ -578,7 +578,7 @@ footer {
 
 
 
-/* DIscover Area styling */
+
 
 .discover-intro {
     margin-bottom: 1.25rem;
@@ -599,6 +599,10 @@ footer {
     color: var(--primary);
 }
 
+#visit-banner {
+  min-height: 2.5rem;
+}
+
 .discover-grid {
     display: grid;
     gap: 1.25rem;
@@ -612,6 +616,10 @@ footer {
         "card6"
         "card7"
         "card8";
+}
+
+#discover-grid{
+    min-height: 1200px;
 }
 
 .card-1 { grid-area: card1; }
