@@ -1,6 +1,6 @@
 import { discoverItems } from "../data/discover.mjs";
 
-// track last visit in localStorage
+// track last visit in localstorage
 const visitBanner = document.querySelector("#visit-banner");
 const visitKey = "ibadanDiscoverLastVisit";
 const dayInMs = 1000 * 60 * 60 * 24;
