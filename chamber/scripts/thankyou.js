@@ -1,24 +1,26 @@
 const params = new URLSearchParams(window.location.search);
-const summaryList = document.querySelector("#application-summary");
+const summary = document.querySelector("#application-summary");
 
-const requiredFields = [
-    { key: "fname", label: "First Name" },
-    { key: "lname", label: "Last Name" },
-    { key: "email", label: "Email Address" },
-    { key: "phone", label: "Mobile Phone Number" },
-    { key: "orgname", label: "Business / Organization Name" },
-    { key: "timestamp", label: "Submitted Date & Time" }
-];
+const labels = {
+  fname: "First Name",
+  lname: "Last Name",
+  email: "Email",
+  phone: "Phone",
+  orgname: "Business / Organization",
+  timestamp: "Submitted"
+};
 
-if (summaryList) {
-    requiredFields.forEach(({ key, label }) => {
-        const dt = document.createElement("dt");
-        dt.textContent = label;
+if (summary) {
+  const keys = Object.keys(labels);
+  keys.forEach((key) => {
+    const dt = document.createElement("dt");
+    dt.textContent = labels[key];
 
-        const dd = document.createElement("dd");
-        dd.textContent = params.get(key) || "Not provided";
+    const dd = document.createElement("dd");
+    const val = params.get(key);
+    dd.textContent = val ? val : "Not provided";
 
-        summaryList.appendChild(dt);
-        summaryList.appendChild(dd);
-    });
+    summary.appendChild(dt);
+    summary.appendChild(dd);
+  });
 }

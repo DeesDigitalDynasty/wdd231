@@ -1,82 +1,81 @@
 import { discoverItems } from "../data/discover.mjs";
 
-// 1. Visitor last-visit message using localStorage and Date.now()
+// track last visit in localStorage
 const visitBanner = document.querySelector("#visit-banner");
-const STORAGE_KEY = "ibadanDiscoverLastVisit";
-const msPerDay = 1000 * 60 * 60 * 24;
+const visitKey = "ibadanDiscoverLastVisit";
+const dayInMs = 1000 * 60 * 60 * 24;
 
 if (visitBanner) {
-    const now = Date.now();
-    const lastVisitRaw = localStorage.getItem(STORAGE_KEY);
-    let message = "Welcome! Let us know if you have any questions.";
+  const now = Date.now();
+  const prevVisit = Number(localStorage.getItem(visitKey));
+  let msg = "Welcome! Let us know if you have any questions.";
 
-    if (lastVisitRaw !== null) {
-        const lastVisit = Number(lastVisitRaw);
-        if (!Number.isNaN(lastVisit)) {
-            const elapsedMs = now - lastVisit;
-            if (elapsedMs < msPerDay) {
-                message = "Back so soon! Awesome!";
-            } else {
-                const daysAgo = Math.floor(elapsedMs / msPerDay);
-                const unit = daysAgo === 1 ? "day" : "days";
-                message = `You last visited ${daysAgo} ${unit} ago.`;
-            }
-        }
+  if (prevVisit) {
+    const diffDays = Math.floor((now - prevVisit) / dayInMs);
+    if (diffDays < 1) {
+      msg = "Back so soon! Awesome!";
+    } else if (diffDays === 1) {
+      msg = "You last visited 1 day ago.";
+    } else {
+      msg = `You last visited ${diffDays} days ago.`;
     }
+  }
 
-    visitBanner.textContent = message;
-    localStorage.setItem(STORAGE_KEY, String(now));
+  visitBanner.textContent = msg;
+  localStorage.setItem(visitKey, String(now));
 }
 
-// 2. Render the 8 interest cards
-const gridContainer = document.querySelector("#discover-grid");
-const modal = document.querySelector("#discover-modal");
-const modalTitle = document.querySelector("#modal-title");
-const modalAddress = document.querySelector("#modal-address");
-const modalDetails = document.querySelector("#modal-details");
-const closeModalBtn = document.querySelector("#close-discover-modal");
+// build cards from discoverItems
+const grid = document.querySelector("#discover-grid");
+const dialog = document.querySelector("#discover-modal");
+const dialogTitle = document.querySelector("#modal-title");
+const dialogAddress = document.querySelector("#modal-address");
+const dialogDetails = document.querySelector("#modal-details");
+const closeBtn = document.querySelector("#close-discover-modal");
 
-if (gridContainer) {
-    discoverItems.forEach((item, index) => {
-        const card = document.createElement("article");
-        card.className = `discover-card card-${index + 1}`;
+if (grid) {
+  discoverItems.forEach((item, i) => {
+    const card = document.createElement("article");
+    card.className = `discover-card card-${i + 1}`;
 
-        const title = document.createElement("h2");
-        title.textContent = item.name;
+    const h2 = document.createElement("h2");
+    h2.textContent = item.name;
 
-        const figure = document.createElement("figure");
-        const img = document.createElement("img");
-        img.src = item.image;
-        img.alt = item.name;
-        img.width = 300;
-        img.height = 200;
-        img.loading = index < 2 ? "eager" : "lazy";
-        figure.appendChild(img);
+    const figure = document.createElement("figure");
+    const img = document.createElement("img");
+    img.src = item.image;
+    img.alt = item.name;
+    img.width = 300;
+    img.height = 200;
+    if (i >= 2) {
+      img.loading = "lazy";
+    }
+    figure.appendChild(img);
 
-        const address = document.createElement("address");
-        address.textContent = item.address;
+    const addr = document.createElement("address");
+    addr.textContent = item.address;
 
-        const description = document.createElement("p");
-        description.textContent = item.description;
+    const desc = document.createElement("p");
+    desc.textContent = item.description;
 
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "learn-more-btn";
-        button.textContent = "learn more";
-        button.addEventListener("click", () => {
-            if (modal && typeof modal.showModal === "function") {
-                modalTitle.textContent = item.name;
-                modalAddress.textContent = item.address;
-                modalDetails.textContent = item.details;
-                modal.showModal();
-            }
-        });
-
-        card.append(title, figure, address, description, button);
-        gridContainer.appendChild(card);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "learn-more-btn";
+    btn.textContent = "Learn More";
+    btn.addEventListener("click", () => {
+      dialogTitle.textContent = item.name;
+      dialogAddress.textContent = item.address;
+      dialogDetails.textContent = item.details;
+      dialog.showModal();
     });
+
+    card.append(h2, figure, addr, desc, btn);
+    grid.appendChild(card);
+  });
 }
 
-if (closeModalBtn && modal) {
-    closeModalBtn.addEventListener("click", () => modal.close());
+if (closeBtn && dialog) {
+  closeBtn.addEventListener("click", () => {
+    dialog.close();
+  });
 }

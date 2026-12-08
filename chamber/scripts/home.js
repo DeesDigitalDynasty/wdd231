@@ -6,7 +6,7 @@ const forecastUrl = `https://api.openweathermap.org/data/2.5/forecast?lat=${lat}
 
 const membersUrl = "data/members.json";
 
-// Fetch Weather Data
+// Fetch Weather 
 const getWeather = async () => {
     try {
         const response = await fetch(weatherUrl);
@@ -48,7 +48,7 @@ const displayForecast = (data) => {
     const forecastContainer = document.querySelector("#forecast-container");
     forecastContainer.innerHTML = "<h3>3-Day Forecast</h3>";
     
-    // Filter list for roughly 24-hour intervals
+    
     const dailyForecasts = data.list.filter(item => item.dt_txt.includes("12:00:00")).slice(0, 3);
 
     const forecastList = document.createElement("ul");
@@ -67,7 +67,7 @@ const displayForecast = (data) => {
     forecastContainer.appendChild(forecastList);
 };
 
-// Fetch and Render Random Member Spotlights
+
 const getSpotlights = async () => {
     try {
         const response = await fetch(membersUrl);
@@ -79,7 +79,7 @@ const getSpotlights = async () => {
             member.membershipLevel === "Gold" || member.membershipLevel === "Silver"
         );
 
-        // Randomly select 2 members
+        // Randomly select 2 
         const shuffled = eliteMembers.sort(() => 0.5 - Math.random());
         const selected = shuffled.slice(0, 2); 
 
@@ -108,6 +108,6 @@ const displaySpotlights = (members) => {
     });
 };
 
-// Initialize Home Page
+
 getWeather();
 getSpotlights();

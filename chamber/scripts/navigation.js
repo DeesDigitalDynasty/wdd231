@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
         menuButton.addEventListener('click', () => {
             navMenu.classList.toggle('open');
             
-            // Toggle hamburger icon between '☰' (menu) and '✕' (close)
+            
             if (navMenu.classList.contains('open')) {
                 menuButton.textContent = '✕';
                 menuButton.setAttribute('aria-label', 'Close Navigation Menu');

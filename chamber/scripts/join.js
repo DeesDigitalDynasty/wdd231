@@ -1,4 +1,4 @@
-// Populate hidden timestamp field when the form loads
+
 const timestampField = document.querySelector("#timestamp");
 if (timestampField) {
     timestampField.value = new Date().toLocaleString("en-NG", {
@@ -7,7 +7,6 @@ if (timestampField) {
     });
 }
 
-// Open and close membership benefit modals
 const triggers = document.querySelectorAll(".modal-trigger");
 const closeButtons = document.querySelectorAll(".close-modal");
 
