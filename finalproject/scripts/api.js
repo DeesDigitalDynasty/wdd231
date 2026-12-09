@@ -1,4 +1,4 @@
-// api.js - gets data from json file and weather api
+// api.js - gets data from the json file and weather api
 
 const scootersUrl = './data/scooters.json';
 

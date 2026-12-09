@@ -53,7 +53,7 @@ export function showScooters(scooters, targetId) {
     container.appendChild(card);
   });
 
-  // attach click listeners
+
   const detailButtons = container.querySelectorAll('.details-btn');
   detailButtons.forEach(function(btn) {
     btn.addEventListener('click', function(e) {
