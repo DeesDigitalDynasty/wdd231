@@ -98,6 +98,11 @@ nav.open {
 .navigation li a:hover,
 .navigation li a.active {
     background-color: var(--primary);
+
+    background-color: var(--secondary);
+    color: var(--white);
+    border: 3px solid #f4b400;
+    font-weight: 700;
 }
 
 /* Main & Hero */
